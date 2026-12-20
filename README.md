@@ -1,2 +1,2 @@
 # RoboCopyGUI-Darkmode-
-A simpe Robocopy GUI for doing multithread moving/copying
+A simple Robocopy GUI for doing multi-thread moving/copying.
